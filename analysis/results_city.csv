@@ -1,0 +1,5 @@
+,city seen,city unseen,penalty %
+median $/mile by equipment,192.981,196.554,1.852
+"linear, coordinates",107.328,106.204,-1.047
+"linear, city one-hot (no coords)",107.952,101.061,-6.383
+LightGBM default (diagnostic),58.363,62.139,6.47

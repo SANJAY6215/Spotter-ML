@@ -1,0 +1,5 @@
+,MAE,RMSE,MAPE%,clean_MAE,clean_RMSE,clean_MAPE%
+"OLS, all training rows",158.05,648.4,6.8,102.86,136.18,4.4
+"OLS, raw target, all rows",160.37,645.66,9.33,105.29,135.56,6.99
+"Huber loss, all rows",159.14,648.6,6.85,103.96,136.95,4.46
+"OLS, flagged rows weight 0",158.09,648.26,6.82,102.89,135.57,4.42

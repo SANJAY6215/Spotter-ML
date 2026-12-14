@@ -1,0 +1,68 @@
+{
+  "Apr-May": {
+    "trend": "hybrid",
+    "cal": "binary",
+    "extras": [
+      "lane"
+    ],
+    "config": "tiny_reg",
+    "inner_train_rows": 4837,
+    "inner_MAE": 55.31
+  },
+  "May-Jun": {
+    "trend": "hybrid",
+    "cal": "none",
+    "extras": [
+      "lane",
+      "daily_mi"
+    ],
+    "config": "more_trees",
+    "inner_train_rows": 9117,
+    "inner_MAE": 51.28
+  },
+  "Jun-Jul": {
+    "trend": "hybrid",
+    "cal": "binary",
+    "extras": [
+      "lane",
+      "dom",
+      "daily_mi"
+    ],
+    "config": "fewer_trees",
+    "inner_train_rows": 14082,
+    "inner_MAE": 33.84
+  },
+  "Jul-Aug": {
+    "trend": "hybrid",
+    "cal": "ramp",
+    "extras": [
+      "lane",
+      "dow",
+      "daily_mi"
+    ],
+    "config": "shallow_long",
+    "inner_train_rows": 18835,
+    "inner_MAE": 35.07
+  },
+  "Aug-Sep": {
+    "trend": "hybrid",
+    "cal": "ramp",
+    "extras": [
+      "lane",
+      "dom"
+    ],
+    "config": "more_trees",
+    "inner_train_rows": 23686,
+    "inner_MAE": 33.09
+  },
+  "Sep-Oct": {
+    "trend": "hybrid",
+    "cal": "ramp",
+    "extras": [
+      "lane"
+    ],
+    "config": "more_trees",
+    "inner_train_rows": 28406,
+    "inner_MAE": 30.94
+  }
+}

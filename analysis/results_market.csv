@@ -1,0 +1,7 @@
+,MAE,RMSE,MAPE%,clean_MAE,clean_RMSE,clean_MAPE%
+"no market_index, no quote_signal",107.69,633.27,4.77,51.75,75.05,2.25
++ quote_signal only,107.46,633.14,4.77,51.52,74.39,2.26
++ market_index (row value),158.06,648.35,6.8,102.86,135.87,4.4
++ market_index (daily mean),159.22,648.75,6.84,104.03,137.14,4.45
++ row MI + quote_signal,158.09,648.26,6.82,102.89,135.57,4.42
++ daily MI + quote_signal,159.28,648.67,6.86,104.09,136.88,4.47
