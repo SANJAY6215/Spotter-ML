@@ -1,0 +1,7 @@
+# Model code (requirements.txt is the original scorer file and is left unchanged). Python 3.14.
+numpy==2.5.5
+pandas==2.3.3
+scikit-learn==1.10.0
+lightgbm==4.7.0
+joblib==1.6.0
+matplotlib==3.11.2

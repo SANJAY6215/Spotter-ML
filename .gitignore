@@ -1,0 +1,40 @@
+# Provided assessment material: do not publish
+train-test.csv
+train_test.csv
+validation.csv
+december-chart-inputs.csv
+validation-predictions-template.csv
+validation_predictions_template.csv
+*.pdf
+!Freight_Rate_Report.pdf
+data/*
+!data/december_chart_inputs.csv
+analysis/results_phase5_predictions.csv
+
+# Secrets and credentials
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.pfx
+credentials*.json
+secrets*.json
+token*.json
+
+# Generated and temporary
+.venv/
+__pycache__/
+*.pyc
+models/
+outputs/
+*.joblib
+*.log
+*.tmp
+.ipynb_checkpoints/
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
